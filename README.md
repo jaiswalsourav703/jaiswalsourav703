@@ -162,19 +162,20 @@ Open to learning, open to collaboration
   </a>
 </p>
 
-<!-- Add your other links below. Uncomment and replace the URLs.
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR-ID">
+  <a href="https://www.linkedin.com/in/sourav-jaiswal-he-him-836a75195/">
     <img src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=00F5D4" alt="LinkedIn" />
   </a>
-  <a href="https://x.com/YOUR-ID">
-    <img src="https://img.shields.io/badge/X-0B1220?style=for-the-badge&logo=x&logoColor=ffffff" alt="X" />
+  <a href="https://www.instagram.com/sourav_jaiswal_/">
+    <img src="https://img.shields.io/badge/Instagram-0B1220?style=for-the-badge&logo=instagram&logoColor=9B5DE5" alt="Instagram" />
   </a>
-  <a href="mailto:you@example.com">
+  <a href="https://www.upwork.com/freelancers/~013e30fc9525a9b5c3?mp_source=share">
+    <img src="https://img.shields.io/badge/Upwork-0B1220?style=for-the-badge&logo=upwork&logoColor=00F5D4" alt="Upwork" />
+  </a>
+  <a href="mailto:jaiswalsourav703@gmail.com">
     <img src="https://img.shields.io/badge/Email-0B1220?style=for-the-badge&logo=gmail&logoColor=9B5DE5" alt="Email" />
   </a>
 </p>
--->
 
 <!-- ===== FOOTER ===== -->
 <p align="center">
