@@ -64,10 +64,71 @@ Open to learning, open to collaboration
 ## 🧰 Tech Stack
 
 <p align="center">
+  <b>Languages</b><br/>
+  <img src="https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge&logo=typescript&logoColor=00F5D4" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=00F5D4" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=00F5D4" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-0B1220?style=for-the-badge&logo=typescript&logoColor=9B5DE5" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Markdown-0B1220?style=for-the-badge&logo=markdown&logoColor=00F5D4" alt="Markdown" />
+  <img src="https://img.shields.io/badge/SQL-0B1220?style=for-the-badge&logoColor=00F5D4" alt="SQL" />
+  <img src="https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge&logo=html5&logoColor=00F5D4" alt="HTML5" />
+  <img src="https://img.shields.io/badge/MQL-0B1220?style=for-the-badge&logoColor=00F5D4" alt="MQL" />
+</p>
+
+<p align="center">
+  <b>Frameworks and libraries</b><br/>
+  <img src="https://img.shields.io/badge/Node.js-0B1220?style=for-the-badge&logo=nodedotjs&logoColor=9B5DE5" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-0B1220?style=for-the-badge&logo=express&logoColor=9B5DE5" alt="Express.js" />
+  <img src="https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&logo=fastapi&logoColor=9B5DE5" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Django-0B1220?style=for-the-badge&logo=django&logoColor=9B5DE5" alt="Django" />
+  <img src="https://img.shields.io/badge/React.js-0B1220?style=for-the-badge&logo=react&logoColor=9B5DE5" alt="React.js" />
+  <img src="https://img.shields.io/badge/Next.js-0B1220?style=for-the-badge&logo=nextdotjs&logoColor=9B5DE5" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Zustand-0B1220?style=for-the-badge&logoColor=9B5DE5" alt="Zustand" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-0B1220?style=for-the-badge&logo=tailwindcss&logoColor=9B5DE5" alt="Tailwind CSS" />
+</p>
+
+<p align="center">
+  <b>Databases and queues</b><br/>
+  <img src="https://img.shields.io/badge/PostgreSQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=00F5D4" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-0B1220?style=for-the-badge&logo=mongodb&logoColor=00F5D4" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/ClickHouse-0B1220?style=for-the-badge&logo=clickhouse&logoColor=00F5D4" alt="ClickHouse" />
+  <img src="https://img.shields.io/badge/Redis-0B1220?style=for-the-badge&logo=redis&logoColor=00F5D4" alt="Redis" />
+  <img src="https://img.shields.io/badge/BullMQ-0B1220?style=for-the-badge&logoColor=00F5D4" alt="BullMQ" />
+  <img src="https://img.shields.io/badge/RabbitMQ-0B1220?style=for-the-badge&logo=rabbitmq&logoColor=00F5D4" alt="RabbitMQ" />
+  <img src="https://img.shields.io/badge/AutoMQ%20(Kafka)-0B1220?style=for-the-badge&logo=apachekafka&logoColor=00F5D4" alt="AutoMQ (Kafka)" />
+  <img src="https://img.shields.io/badge/Pub%2FSub-0B1220?style=for-the-badge&logoColor=00F5D4" alt="Pub/Sub" />
+</p>
+
+<p align="center">
+  <b>Cloud and DevOps</b><br/>
+  <img src="https://img.shields.io/badge/AWS-0B1220?style=for-the-badge&logo=amazonwebservices&logoColor=9B5DE5" alt="AWS" />
+  <img src="https://img.shields.io/badge/GCP-0B1220?style=for-the-badge&logo=googlecloud&logoColor=9B5DE5" alt="GCP" />
+  <img src="https://img.shields.io/badge/Docker-0B1220?style=for-the-badge&logo=docker&logoColor=9B5DE5" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-0B1220?style=for-the-badge&logo=kubernetes&logoColor=9B5DE5" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Jenkins-0B1220?style=for-the-badge&logo=jenkins&logoColor=9B5DE5" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/GitLab-0B1220?style=for-the-badge&logo=gitlab&logoColor=9B5DE5" alt="GitLab" />
+  <img src="https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=9B5DE5" alt="Git" />
+</p>
+
+<p align="center">
+  <b>Logging and observability</b><br/>
+  <img src="https://img.shields.io/badge/Elasticsearch-0B1220?style=for-the-badge&logo=elasticsearch&logoColor=00F5D4" alt="Elasticsearch" />
+  <img src="https://img.shields.io/badge/Logstash-0B1220?style=for-the-badge&logo=logstash&logoColor=00F5D4" alt="Logstash" />
+  <img src="https://img.shields.io/badge/Kibana-0B1220?style=for-the-badge&logo=kibana&logoColor=00F5D4" alt="Kibana" />
+  <img src="https://img.shields.io/badge/Fluent%20Bit-0B1220?style=for-the-badge&logo=fluentbit&logoColor=00F5D4" alt="Fluent Bit" />
+  <img src="https://img.shields.io/badge/Sentry-0B1220?style=for-the-badge&logo=sentry&logoColor=00F5D4" alt="Sentry" />
+  <img src="https://img.shields.io/badge/New%20Relic-0B1220?style=for-the-badge&logo=newrelic&logoColor=00F5D4" alt="New Relic" />
+  <img src="https://img.shields.io/badge/Loki-0B1220?style=for-the-badge&logo=grafana&logoColor=00F5D4" alt="Loki" />
+  <img src="https://img.shields.io/badge/Grafana-0B1220?style=for-the-badge&logo=grafana&logoColor=00F5D4" alt="Grafana" />
+  <img src="https://img.shields.io/badge/Tempo-0B1220?style=for-the-badge&logo=grafana&logoColor=00F5D4" alt="Tempo" />
+  <img src="https://img.shields.io/badge/Mimir-0B1220?style=for-the-badge&logo=grafana&logoColor=00F5D4" alt="Mimir" />
+  <img src="https://img.shields.io/badge/Prometheus-0B1220?style=for-the-badge&logo=prometheus&logoColor=00F5D4" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-0B1220?style=for-the-badge&logo=opentelemetry&logoColor=00F5D4" alt="OpenTelemetry" />
+</p>
+
+<p align="center">
+  <b>Testing and API tools</b><br/>
+  <img src="https://img.shields.io/badge/pytest-0B1220?style=for-the-badge&logo=pytest&logoColor=9B5DE5" alt="pytest" />
+  <img src="https://img.shields.io/badge/Jest-0B1220?style=for-the-badge&logo=jest&logoColor=9B5DE5" alt="Jest" />
+  <img src="https://img.shields.io/badge/Postman-0B1220?style=for-the-badge&logo=postman&logoColor=9B5DE5" alt="Postman" />
 </p>
 
 <!-- Add more skills here. Copy a line and change the label, color and logo name.
